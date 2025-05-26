@@ -1,1 +1,1 @@
-custom sidebar
+Also available on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
