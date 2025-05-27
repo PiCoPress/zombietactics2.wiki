@@ -3,7 +3,7 @@ Zombie Tactics 2 makes zombies over powered.
 
 ## Install
 Install Zombie Tactics 2 on [Modrinth](https://modrinth.com/mod/zombietactics2)
-Or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
+or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
 
 ## Available Minecraft versions
 - 1.21.5 (Maintaining)
