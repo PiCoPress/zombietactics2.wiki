@@ -25,7 +25,14 @@ WIP
   - Plane: Stuff
     - .
 - mixin
-  - .
+  - BreakDoorGoalMixin
+  - MeleeAttackGoalMixin
+  - MobMixin
+  - PathFinderMixin
+  - ServerLevelMixin
+  - ZombieMisc
+  - ZombieMixin
+  - ZombieVillagerMixin
 - util
   - Tactics
     - getRelativeRotation: A method to get a rotation relative position
