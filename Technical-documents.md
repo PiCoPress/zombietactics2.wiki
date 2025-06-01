@@ -24,10 +24,13 @@ WIP
   - IMain: MOD_ID is in here
   - Plane: Stuff
     - .
+  - GoalPlane
 - mixin
   - BreakDoorGoalMixin
+  - LivingEntityMixin
   - MeleeAttackGoalMixin
   - MobMixin
+  - LivingEntityMixin
   - PathFinderMixin
   - ServerLevelMixin
   - ZombieMisc
