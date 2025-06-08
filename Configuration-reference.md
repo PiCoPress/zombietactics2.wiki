@@ -39,23 +39,27 @@
 - accuracy
 - no_idle
 
-# Flying
+# Moving
+- aggressive_speed
+- jump_block
 - can_fly
 - fly_speed
+- can_swim
+- swim_speed
 
 # General
 - heal_amount
-- aggressive_speed
 - attack_cooldown
 - sun_sensitive
 - no_mercy
 - can_float
-- jump_block
 - jump_acceleration
 - pickup_range
+- pickup_priority
 
 # Debug
 - show_nodes
 - show_delta_movement
 - never_die
 - glow_zombie
+- water_breathing
