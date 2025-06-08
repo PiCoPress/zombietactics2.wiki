@@ -1,56 +1,56 @@
 WIP
 
-# Common side
+# Common-side
 - attachments
-  - FindTargetType: An enum that includes SIMPLE, LINEAR, INTENSIVE, OVERLOAD
+  - FindTargetType: An enum that includes `SIMPLE, LINEAR, INTENSIVE, OVERLOAD`
   - MiningData: Mutable data class used in BreakBlockGoal
   - MiningRoutines: The sequences to break around blocks
 - commands
   - CommandSumZ: It simply spawns N zombies
-- goals
-  - BreakBlockGoal: An abstract class of goal to implement complex mining behaviors
-  - mining
-    - DestroyBlockGoal: A goal to Break specific blocks
-    - MonsterBreakBlockGoal: Activates if zombies can't create a path to reach a target
-  - move
-    - AvoidEnemyGoal: Avoid if zombies can't win a target 
-    - SelectiveFloatGoal: Zombies float and sink only when certain cases
-    - ZombieGoal: Enchanced ZombieAttackGoal
-  - target
-    - DamagedByGoal: A class to fix some bugs
-    - FindAllTargetsGoal: Scan all possible targets within their follow range
-    - GoToWantedItem: Search desired types of items
+- ai
+  - goals
+    - BreakBlockGoal: An abstract class of goal to implement complex mining behaviors
+    - mining
+      - DestroyBlockGoal: A goal to Break specific blocks
+      - MonsterBreakBlockGoal: Activates if zombies can't create a path to reach a target
+    - move
+      - AvoidEnemyGoal: Avoid if zombies can't win a target 
+      - SelectiveFloatGoal: Zombies float and sink only when certain cases
+      - ZombieGoal: Enchanced ZombieAttackGoal
+    - target
+      - DamagedByGoal: A class to fix some bugs
+      - FindAllTargetsGoal: Scan all possible targets within their follow range
+      - GoToWantedItem: Search desired types of items
+  - path
+    - navigation
+      - AmphibiousNavigation: To be able to set `canFloat`
 - impl
-  - IMain: MOD_ID is in here
-  - Plane: Stuff
-    - .
-  - GoalPlane
+  - IMain: Defines `MOD_ID`
+  - Plane: Getter/Setter interface for mixin classes
+  - GoalPlane: Equals to `Plane` but seperates from `Plane`
 - mixin
   - BreakDoorGoalMixin
   - LivingEntityMixin
   - MeleeAttackGoalMixin
   - MobMixin
-  - LivingEntityMixin
-  - PathFinderMixin
-  - ServerLevelMixin
+  - MonsterMixin
+  - PathFinderMixin: Overwrites pathfinding algorithm
+  - ServerLevelMixin: Manages `FindAllTargetsGoal`'s static list
   - ZombieMisc
   - ZombieMixin
   - ZombieVillagerMixin
 - util
-  - Tactics
+  - Tactics: Util class
     - getRelativeRotation: A method to get a rotation relative position
     - ItemUtil: Item utility class
-      - .
     - World: Useful when manipuplating a world
-      - .
-    - Heuristic
-      - .
+    - Heuristic: Provides heuristic-based methods
 
-# Client side
+# Loader-side
 - Fabric
-  - Main
-  - FabricConfig
-  - ModMenuImpl: Just for Modmenu
+  - Main: Main class
+  - FabricConfig: Configuration mapping for Fabric using MidnightLib
+  - ModMenuImpl: Integration for Modmenu
 - NeoForge
-  - Main
-  - NeoForgeConfig
+  - Main: Main class
+  - NeoForgeConfig: Configuration mapping for NeoForge
