@@ -9,9 +9,13 @@ Install Zombie Tactics 2 on [Modrinth](https://modrinth.com/mod/zombietactics2)
 or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
 
 ## Available Minecraft versions
-- 1.21.5 (Maintaining)
-- ~1.21.4 (No longer updated)~
-- 1.21.1 (Maintaining)
+### ✅ Maintaining
+- 1.21.6
+- 1.21.1
+
+#### ⚠️ No longer updated
+- 1.21.5
+- 1.21.4
 
 ## Requires
 - Architectury API(NeoForge, Fabric)
