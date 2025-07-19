@@ -10,7 +10,7 @@ or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
 
 ## Available Minecraft versions
 ### ✅ Maintaining
-- 1.21.6-7
+- 1.21.6-8
 - 1.21.1
 
 ### ⚠️ No longer updated
