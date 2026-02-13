@@ -1,5 +1,5 @@
 # Welcome to the zombietactics2 wiki!
-Zombie Tactics 2 makes zombies over powered.
+Zombie Tactics 2 makes zombies overpowered.
 
 ![Modrinth Downloads](https://img.shields.io/modrinth/dt/zombietactics2?style=for-the-badge&logo=modrinth)  
 ![CurseForge Downloads](https://img.shields.io/curseforge/dt/1262734?style=for-the-badge&logo=curseforge&color=red)
@@ -10,11 +10,11 @@ or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
 
 ## Available Minecraft versions
 ### ✅ Maintaining
-- 1.21.9-10
-- 1.21.1
+- 1.21.11
 
 ### ⚠️ No longer updated
 - 1.21.4 ~ 1.21.8
+- 1.21.1
 
 ## Requires
 - Architectury API(NeoForge, Fabric)
