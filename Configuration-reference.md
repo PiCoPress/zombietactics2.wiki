@@ -34,6 +34,7 @@
 - avoidance
 - simulate
 - disseminate
+- delay_to_attack
 
 # Optimize
 - accuracy
