@@ -13,7 +13,7 @@ or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/zombietactics2)
 - 1.21.11
 
 ### ⚠️ No longer updated
-- 1.21.4 ~ 1.21.8
+- 1.21.4 ~ 1.21.10
 - 1.21.1
 
 ## Requires
